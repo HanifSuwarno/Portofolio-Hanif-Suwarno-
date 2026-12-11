@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" role="img" aria-label="Ilustrasi inisial Ahmad Hanif Suwarno">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F1F5F2"/>
+      <stop offset="100%" stop-color="#FDDADC"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="400" fill="url(#bg)"/>
+  <circle cx="200" cy="200" r="120" fill="#780026" opacity="0.1"/>
+  <circle cx="200" cy="200" r="88" fill="#780026"/>
+  <text x="200" y="218" text-anchor="middle" font-family="Syne, sans-serif" font-size="64" font-weight="700" fill="#FFFFFF">AH</text>
+</svg>
